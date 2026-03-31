@@ -1,0 +1,30 @@
+ai_provider: mixed
+openai_api_key: ''
+google_api_key: ''
+openai:
+  brand_analysis_model: ''
+  content_generation_model: ''
+  batch_size: 5
+  reanalyze: false
+  available_models:
+  - gpt-4.1
+  - gpt-4.1-mini
+  - gpt-4.1-nano
+gemini:
+  brand_analysis_model: gemini-2.5-flash-preview-05-20
+  content_generation_model: gemini-2.5-flash-preview-05-20
+  batch_size: 5
+  available_models:
+  - gemini-2.5-flash-preview-05-20
+  - gemini-2.5-pro-preview-06-05
+database_path: threads_viral_db.sqlite
+crawler:
+  headless: true
+  scroll_pause: 1.5
+  max_posts_per_account: 20
+  batch_size: 10
+logging:
+  level: INFO
+  file_path: logs/system.log
+system:
+  database_path: threads_viral_db.sqlite

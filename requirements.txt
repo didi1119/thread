@@ -1,0 +1,52 @@
+# Thread 內容創作系統依賴套件
+# 基於實際導入分析的精確依賴列表
+# 
+# 安裝方法: pip install -r requirements.txt
+
+# === 核心 GUI 框架 ===
+PyQt5>=5.15.0
+
+# === 配置與環境 ===
+PyYAML>=6.0
+python-dotenv>=0.19.0
+
+# === AI API 客戶端 ===
+openai>=1.0.0
+google-genai>=0.3.0  # 新版Gemini API (非google-generativeai)
+
+# === 網頁爬蟲 ===
+playwright>=1.30.0
+parsel>=1.6.0
+nested-lookup>=0.2.25
+
+# === 網路請求 ===
+requests>=2.25.0
+
+# === 圖像處理 ===
+Pillow>=8.0.0
+
+# === 打包工具 (開發時用) ===
+pyinstaller>=5.0.0
+
+# === Python 內建模組 (無需安裝) ===
+# sqlite3 - Python 內建
+# asyncio - Python 內建  
+# json - Python 內建
+# os - Python 內建
+# sys - Python 內建
+# typing - Python 內建
+# pathlib - Python 內建
+# datetime - Python 內建
+# time - Python 內建
+# logging - Python 內建
+# hashlib - Python 內建
+# uuid - Python 內建
+# re - Python 內建
+# csv - Python 內建
+# threading - Python 內建
+# traceback - Python 內建
+# argparse - Python 內建
+# shutil - Python 內建
+# plistlib - Python 內建 (macOS)
+
+ 

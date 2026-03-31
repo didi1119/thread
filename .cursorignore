@@ -1,0 +1,7 @@
+
+
+# 保留可編輯的內容創作相關文件：
+# ui/modules/creation_tab.py - 可編輯
+# ui/modules/creation_thread.py - 可編輯（如果存在）
+# brands/*/content_*.py - 可編輯（內容創作相關）
+# brands/*/templates/ - 可編輯（模板相關） 

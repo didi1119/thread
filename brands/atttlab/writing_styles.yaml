@@ -1,0 +1,9 @@
+philosophical_question:
+  description: 以提問方式探討議題，不強下結論，引導深入自省。用問題串聯思考邏輯，讓讀者在思辨中找到答案。
+  name: 哲學問答型
+scientific_analysis:
+  description: 用科學研究和數據支撐觀點，但保持平易近人的表達方式。結合認知科學、心理學研究來解釋注意力現象。
+  name: 科學解析型
+practical_guide:
+  description: 提供具體可行的訓練方法和技巧，注重實操性和即時效果。每個建議都有明確的執行步驟。
+  name: 實用指導型 
